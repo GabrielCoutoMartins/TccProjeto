@@ -1,0 +1,23 @@
+<ion-header translucent>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Detalhes</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+	<div class="ion-margin-top">
+		<iframe scrolling='no' frameborder="0" [src]="sanitize('https://thingspeak.com/channels/'+this.channel.channelid+'/charts/1?api_key='+this.channel.apikey+'&bgcolor=%23ffffff&color=%23d62020&dynamic=true&results=60&width=370&height=240&type=line&update=15')"></iframe>
+	</div>
+	<div class="ion-margin-top">
+		<iframe scrolling='no' frameborder="0" [src]="sanitize('https://thingspeak.com/channels/'+this.channel.channelid+'/charts/2?api_key='+this.channel.apikey+'&bgcolor=%23ffffff&color=%23d62020&dynamic=true&results=60&width=370&height=240&type=line&update=15')"></iframe>
+	</div>
+	<div class="ion-margin-top">
+		<iframe scrolling='no' frameborder="0" [src]="sanitize('https://thingspeak.com/channels/'+this.channel.channelid+'/charts/3?api_key='+this.channel.apikey+'&bgcolor=%23ffffff&color=%23d62020&dynamic=true&results=60&width=370&height=240&type=line&update=15')"></iframe>
+	</div>
+	<div class="ion-margin-top">
+		<iframe scrolling='no' frameborder="0" [src]="sanitize('https://thingspeak.com/channels/'+this.channel.channelid+'/charts/4?api_key='+this.channel.apikey+'&bgcolor=%23ffffff&color=%23d62020&dynamic=true&results=60&width=370&height=240&type=line&update=15')"></iframe>
+	</div>
+</ion-content>

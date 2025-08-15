@@ -1,0 +1,32 @@
+<ion-header translucent>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Adicionar Canal</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+	<ion-list>
+		<ion-item class="ion-margin-top">
+			<ion-label class="labe" position="stacked">Servidor url</ion-label>
+     		<ion-input type="text" disabled="true">https://thingspeak.com</ion-input>
+    	</ion-item>
+    	<ion-item class="ion-margin-top">
+    		<ion-label class="labe" position="floating" autofocus="true">ID do Canal</ion-label>
+     		<ion-input type="text" autofocus="true" [(ngModel)]="channel_id"></ion-input>
+    	</ion-item>
+    	<ion-item lines="none">
+  			<ion-label>Privado</ion-label>
+  			<ion-checkbox [(ngModel)]="checkprivado" (ionChange)="updatePrivado()"  slot="start" ></ion-checkbox>
+		</ion-item>
+		<ion-item id="text" class="ion-margin-top" style="display: none;" >
+    		<ion-label class="labe" position="floating" autofocus="true">API Key</ion-label>
+     		<ion-input type="text" autofocus="true" [(ngModel)]="api_key"></ion-input>
+    	</ion-item>
+    	<ion-button class="ion-margin-bottom" (click)="loadData()" expand="block">
+          	Adicionar
+        </ion-button>
+    </ion-list>
+</ion-content>

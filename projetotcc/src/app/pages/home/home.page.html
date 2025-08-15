@@ -1,0 +1,24 @@
+<ion-header>
+  <ion-toolbar>
+    	<ion-title>Canais de Monitoramento</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+	<ion-list>
+      	<ion-item class="bordas" lines="none" *ngFor="let channel of channels" [href]="'/details/' + channel.uid">
+        	<ion-label>
+          		<h2><b>{{channel.nome}}</b></h2>
+          		<p>canal id: {{channel.channelid}}</p>
+
+        	</ion-label>
+      	</ion-item>
+  	</ion-list>
+
+	<ion-fab vertical="bottom" horizontal="end" slot="fixed">
+    <ion-fab-button>
+      <ion-icon name="add" routerLink="/add"></ion-icon>
+    </ion-fab-button>
+  	</ion-fab>
+
+</ion-content>
